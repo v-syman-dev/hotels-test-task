@@ -54,17 +54,14 @@ DB_PASSWORD=postgres \
 mvn spring-boot:run
 ```
 
-`application.yaml` already contains both configurations:
+`application.yaml` already contains 3 configurations:
 - default profile -> H2
 - `postgres` profile -> PostgreSQL
+- `docker` profile -> PostgreSQL
 
 ## Docker
 
-### Build image
-
-```bash
-docker build -t hotels-app .
-```
+### Fast run
 
 ### Run app with PostgreSQL via Docker Compose
 
